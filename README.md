@@ -1,15 +1,4 @@
-## Hi there 👋
-
-<!--
-**jhantusamui/jhantusamui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...# 💫 About Me:
+# 💫 About Me:
 ### 👋 Hi, I'm Jhantu Samui<br><br>I'm a **Full-Stack Software Developer with 2+ years of experience**, building scalable web applications, real-time systems, and backend solutions using JavaScript, TypeScript, React, Node.js, and MongoDB.<br><br>Currently exploring **AI Agents, LLM integrations, and AI Automation** while working with Gemini API, RAG, Redis, BullMQ, and modern backend architectures.<br><br>🚀 **Currently Building:** AI-powered automation systems, intelligent agents, and full-stack applications.<br><br>💡 **Interested In:** Full-Stack Development, AI Engineering, System Design, and Scalable Backend Architecture.<br><br>**My Goal:** Build intelligent, reliable, and scalable software that solves real-world problems.
 
 
@@ -27,7 +16,3 @@ Here are some ideas to get you started:
 [![](https://komarev.com/ghpvc/?username=jhantusamui&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
